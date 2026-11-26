@@ -791,8 +791,11 @@ export default function WebLinkDevelopment() {
                         </a>
 
                         <div className="text-slate-600 text-center">
-                            {t.footer.copyright}
-                        </div>
+    {t.footer.copyright}
+    <div className="mt-2 text-sm text-slate-500" dir="ltr">
+        WEBLINK · עוסק 330522459
+    </div>
+</div>
 
                         <div className="flex gap-8">
                             <a href="#" className="text-slate-600 hover:text-blue-600 transition-colors font-medium text-lg">{t.footer.legal}</a>
@@ -800,9 +803,6 @@ export default function WebLinkDevelopment() {
                             <a href="#contact" className="text-slate-600 hover:text-blue-600 transition-colors font-medium text-lg">{t.nav.contact}</a>
                         </div>
                     </div>
-                    <div className="mt-10 pt-6 border-t border-slate-200 text-center text-sm text-slate-500" dir="ltr">
-    WEBLINK · עוסק 330522459
-</div>
                 </div>
             </footer>
         </div>
